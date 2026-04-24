@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".InputFragment"
+    android:background="#F8CF87">
+
+    <EditText
+        android:id="@+id/dk_edit_salary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:hint="Enter Salary"/>
+
+    <EditText
+        android:id="@+id/dk_edit_rent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/dk_edit_salary"
+        android:hint="Enter Rent"/>
+
+    <EditText
+        android:id="@+id/dk_edit_feed"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/dk_edit_rent"
+        android:hint="Enter Feed"/>
+
+    <Button
+        android:id="@+id/dk_btn_calc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/dk_edit_feed"
+        android:text="Calculate"
+        android:layout_marginTop="25dp"
+        android:textSize="18sp"
+        android:backgroundTint="#2196F3"/>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
